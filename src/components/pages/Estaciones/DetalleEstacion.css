@@ -1,0 +1,14 @@
+.contenedor-detalle-estacion {
+  .contenedor-cabecera {
+    display: flex;
+    .titulo-estacion {
+      width: 90%;
+      display: flex;
+      justify-content: center;
+    }
+    .icono-volver {
+      cursor: pointer;
+      width: 25px;
+    }
+  }
+}

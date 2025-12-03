@@ -1,0 +1,28 @@
+.contenedor-filtros {
+  .contenedor-input {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  margin-bottom: 20px;
+  padding: 20px;
+  .contenerdor-boton-busqueda {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+}
+
+.contenedor-info-btns {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.table-responsive{
+    .container-sin-resultados{
+        display: flex;
+        justify-content: center;
+    }
+}

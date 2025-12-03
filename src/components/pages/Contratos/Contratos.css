@@ -1,0 +1,16 @@
+.contenedor-filtros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contenedor-input {
+  display: flex;
+  gap: 10px;
+  width: 70%;
+}
+
+.contenerdor-boton-busqueda {
+  display: flex;
+  align-items: center;
+}
